@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  @apply overflow-x-hidden scroll-smooth;
+}
+
+body {
+  @apply bg-green-950 text-white;
+}
+
+.nav-link {
+  @apply text-xl font-bold duration-300 hover:text-yellow-500;
+}
+
+.nav-link.active {
+  @apply text-yellow-500;
+}
+
+/* تظهر القائمة في الشاشات الصغيرة عند الضغط */
+.show-menu {
+  left: 0 !important;
+}
+
+/* button  */
+.btn:hover {
+  @apply opacity-95;
+}
+
+.btn-outline {
+  @apply bg-transparent border-l border-yellow-500;
+}
+
+.btn-outline:hover {
+  @apply bg-yellow-500 text-white;
+}
+
+/* style about */
+h2 {
+  @apply text-3xl font-bold mb-4 text-yellow-500;
+}
+/* h3 {
+  @apply text-2xl font-bold mb-4 ;
+} */
+
+.title {
+  @apply text-4xl font-bold mb-6 text-yellow-500;
+}
+
+/* style popular */
+.popular__card:hover img {
+  @apply -top-8;
+}
+
+/* style review */
+  .swiper-pagination-bullet-active {
+    @apply bg-green-500;
+  }
+
+
+
